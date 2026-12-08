@@ -1,0 +1,35 @@
+{
+  "assets": [
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf",
+    "assets/fonts/lucide.ttf",
+    "assets/icon.png",
+    "assets/splash.png"
+  ],
+  "assetEtags": {
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf": "089626541d659b86",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf": "f0b4918e52eee9e9",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf": "790ed41f7ec48731",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf": "9da75facf29358ef",
+    "assets/fonts/lucide.ttf": "a4b25cfe1e31c4b3",
+    "assets/icon.png": "11db2f876091a49d",
+    "assets/splash.png": "4178086968499418"
+  },
+  "assetHashes": {
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf": "089626541d659b86",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf": "f0b4918e52eee9e9",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf": "790ed41f7ec48731",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf": "9da75facf29358ef",
+    "assets/fonts/lucide.ttf": "a4b25cfe1e31c4b3",
+    "assets/icon.png": "11db2f876091a49d",
+    "assets/splash.png": "4178086968499418"
+  },
+  "assetCache": {
+    "version": 1,
+    "immutable": true,
+    "maxAgeSeconds": 31536000,
+    "versionedUrls": true
+  }
+}

@@ -1,6 +1,7 @@
 # Dart / DartNative build & tool outputs
 .dart_tool/
-build/
+build/*
+!build/preview/
 .packages
 pubspec.lock
 

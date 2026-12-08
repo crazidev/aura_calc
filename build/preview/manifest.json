@@ -1,0 +1,205 @@
+{
+  "protocol": "dart_go",
+  "appName": "Aura Calc",
+  "packageName": "calculator",
+  "appVersion": "1.0.0+1",
+  "dartGoVersion": "0.1.0",
+  "runtimeVersion": "0.1.0",
+  "dartnativeVersion": "1.10.1",
+  "depMode": false,
+  "hasAstBundle": true,
+  "astUrl": "guest.ast",
+  "astPending": false,
+  "astModuleFingerprints": {
+    "package:calculator/main.dart": "-3df64dd2200d9625",
+    "package:calculator/screens/calculator_screen.dart": "-5e9ccc775171cccb",
+    "package:calculator/engine/calculator_engine.dart": "7845d0a6fd55ffa1",
+    "package:calculator/engine/unit_converter.dart": "10002044583cb7e3",
+    "package:calculator/theme/calculator_theme.dart": "28e412b0f83cb4a5",
+    "package:calculator/widgets/keypad_sheet.dart": "4f7d470436f79f3",
+    "package:calculator/theme/lucide_icons.dart": "-267a21558e75f66b",
+    "package:calculator/widgets/tactile_key.dart": "-18a2ee991cd5e087",
+    "package:calculator/widgets/liquid_glass_display.dart": "54fa6c5620fb00a3",
+    "package:calculator/widgets/liquid_glass_toolbar.dart": "-4bd9d88ddc3b2e9f",
+    "package:calculator/widgets/overlay_panels.dart": "3c2106fbdaa3f334"
+  },
+  "hasIcon": true,
+  "iconUrl": "assets/icon.png?v=11db2f876091a49d",
+  "hasSplash": true,
+  "splashUrl": "assets/splash.png?v=4178086968499418",
+  "splashBackgroundColor": "#CE5410",
+  "splashBackgroundColorDark": "#CE5410",
+  "assets": [
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf",
+    "assets/fonts/lucide.ttf",
+    "assets/icon.png",
+    "assets/splash.png"
+  ],
+  "assetEtags": {
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf": "089626541d659b86",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf": "f0b4918e52eee9e9",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf": "790ed41f7ec48731",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf": "9da75facf29358ef",
+    "assets/fonts/lucide.ttf": "a4b25cfe1e31c4b3",
+    "assets/icon.png": "11db2f876091a49d",
+    "assets/splash.png": "4178086968499418"
+  },
+  "assetHashes": {
+    "assets/fonts/YanoneKaffeesatz-Bold.ttf": "089626541d659b86",
+    "assets/fonts/YanoneKaffeesatz-Medium.ttf": "f0b4918e52eee9e9",
+    "assets/fonts/YanoneKaffeesatz-Regular.ttf": "790ed41f7ec48731",
+    "assets/fonts/YanoneKaffeesatz-SemiBold.ttf": "9da75facf29358ef",
+    "assets/fonts/lucide.ttf": "a4b25cfe1e31c4b3",
+    "assets/icon.png": "11db2f876091a49d",
+    "assets/splash.png": "4178086968499418"
+  },
+  "assetCache": {
+    "version": 1,
+    "immutable": true,
+    "maxAgeSeconds": 31536000,
+    "versionedUrls": true
+  },
+  "iconFonts": [
+    {
+      "family": "CupertinoIcons",
+      "package": "cupertino_icons",
+      "builtIn": true,
+      "hasFontFile": false,
+      "url": null,
+      "glyphCount": 12,
+      "names": [
+        "arrow_right_arrow_left",
+        "checkmark",
+        "delete_left",
+        "plus_slash_minus",
+        "scribble",
+        "square_grid_2x2"
+      ],
+      "codePoints": [
+        62461,
+        62731,
+        63009,
+        63357,
+        63435,
+        63492
+      ]
+    },
+    {
+      "family": "MaterialIcons",
+      "package": "flutter",
+      "builtIn": true,
+      "hasFontFile": false,
+      "url": null,
+      "glyphCount": 1,
+      "names": [
+        "color_lens_rounded"
+      ],
+      "codePoints": []
+    },
+    {
+      "family": "YanoneKaffeesatz-Bold",
+      "package": null,
+      "builtIn": false,
+      "hasFontFile": true,
+      "url": "fonts/YanoneKaffeesatz-Bold.ttf?v=089626541d659b86",
+      "etag": "089626541d659b86",
+      "glyphCount": 0,
+      "names": [],
+      "codePoints": []
+    },
+    {
+      "family": "YanoneKaffeesatz-Medium",
+      "package": null,
+      "builtIn": false,
+      "hasFontFile": true,
+      "url": "fonts/YanoneKaffeesatz-Medium.ttf?v=f0b4918e52eee9e9",
+      "etag": "f0b4918e52eee9e9",
+      "glyphCount": 0,
+      "names": [],
+      "codePoints": []
+    },
+    {
+      "family": "YanoneKaffeesatz-Regular",
+      "package": null,
+      "builtIn": false,
+      "hasFontFile": true,
+      "url": "fonts/YanoneKaffeesatz-Regular.ttf?v=790ed41f7ec48731",
+      "etag": "790ed41f7ec48731",
+      "glyphCount": 0,
+      "names": [],
+      "codePoints": []
+    },
+    {
+      "family": "YanoneKaffeesatz-SemiBold",
+      "package": null,
+      "builtIn": false,
+      "hasFontFile": true,
+      "url": "fonts/YanoneKaffeesatz-SemiBold.ttf?v=9da75facf29358ef",
+      "etag": "9da75facf29358ef",
+      "glyphCount": 0,
+      "names": [],
+      "codePoints": []
+    },
+    {
+      "family": "lucide",
+      "package": null,
+      "builtIn": false,
+      "hasFontFile": true,
+      "url": "fonts/lucide.ttf?v=a4b25cfe1e31c4b3",
+      "etag": "a4b25cfe1e31c4b3",
+      "glyphCount": 0,
+      "names": [],
+      "codePoints": []
+    }
+  ],
+  "iconFontsHash": "7495f6e70b06e3d1",
+  "fonts": [
+    {
+      "family": "YanoneKaffeesatz-Regular",
+      "asset": "assets/fonts/YanoneKaffeesatz-Regular.ttf",
+      "url": "fonts/YanoneKaffeesatz-Regular.ttf"
+    },
+    {
+      "family": "YanoneKaffeesatz-Medium",
+      "asset": "assets/fonts/YanoneKaffeesatz-Medium.ttf",
+      "url": "fonts/YanoneKaffeesatz-Medium.ttf"
+    },
+    {
+      "family": "YanoneKaffeesatz-SemiBold",
+      "asset": "assets/fonts/YanoneKaffeesatz-SemiBold.ttf",
+      "url": "fonts/YanoneKaffeesatz-SemiBold.ttf"
+    },
+    {
+      "family": "YanoneKaffeesatz-Bold",
+      "asset": "assets/fonts/YanoneKaffeesatz-Bold.ttf",
+      "url": "fonts/YanoneKaffeesatz-Bold.ttf"
+    },
+    {
+      "family": "lucide",
+      "asset": "assets/fonts/lucide.ttf",
+      "url": "fonts/lucide.ttf"
+    }
+  ],
+  "profile": false,
+  "supportedPlugins": {
+    "dartnative": "^1.0.0",
+    "dartnative_ios": "^1.0.0",
+    "dartnative_android": "^1.0.0"
+  },
+  "unsupportedPlugins": [],
+  "versionMismatches": [],
+  "hasServerComponents": false,
+  "serverComponentsUrl": null,
+  "serverComponents": {},
+  "build": {
+    "generatedBy": "dngo build preview",
+    "builtAt": "2026-12-08T20:24:16.036711Z",
+    "dngoVersion": "0.1.0",
+    "entryPoint": "package:calculator/main.dart",
+    "moduleCount": 11,
+    "byteSize": 134644
+  }
+}

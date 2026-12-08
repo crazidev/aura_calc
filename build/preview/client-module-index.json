@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "fingerprint": "-739ee9b838776e74",
+  "modules": [
+    "package:calculator/engine/calculator_engine.dart",
+    "package:calculator/engine/unit_converter.dart",
+    "package:calculator/main.dart",
+    "package:calculator/screens/calculator_screen.dart",
+    "package:calculator/theme/calculator_theme.dart",
+    "package:calculator/theme/lucide_icons.dart",
+    "package:calculator/widgets/keypad_sheet.dart",
+    "package:calculator/widgets/liquid_glass_display.dart",
+    "package:calculator/widgets/liquid_glass_toolbar.dart",
+    "package:calculator/widgets/overlay_panels.dart",
+    "package:calculator/widgets/tactile_key.dart"
+  ]
+}
