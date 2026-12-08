@@ -1,0 +1,34 @@
+name: calculator
+description: "A Liquid Glass tactile calculator built with DartNative and previewed in DartNative Go."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0-0
+
+dependencies:
+  dartnative: ^1.0.0
+  dartnative_ios: ^1.0.0
+  dartnative_android: ^1.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
+
+dartnative:
+  fonts:
+    - family: YanoneKaffeesatz-Regular
+      fonts:
+        - asset: assets/fonts/YanoneKaffeesatz-Regular.ttf
+    - family: YanoneKaffeesatz-Medium
+      fonts:
+        - asset: assets/fonts/YanoneKaffeesatz-Medium.ttf
+    - family: YanoneKaffeesatz-SemiBold
+      fonts:
+        - asset: assets/fonts/YanoneKaffeesatz-SemiBold.ttf
+    - family: YanoneKaffeesatz-Bold
+      fonts:
+        - asset: assets/fonts/YanoneKaffeesatz-Bold.ttf
+    - family: lucide
+      fonts:
+        - asset: assets/fonts/lucide.ttf

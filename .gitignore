@@ -1,0 +1,12 @@
+# Dart / DartNative build & tool outputs
+.dart_tool/
+build/
+.packages
+pubspec.lock
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
