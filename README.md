@@ -16,13 +16,11 @@
 
 ## Highlights
 
-- **Three Curated Themes** — Switch seamlessly between **Sunset Amber**, **Cobalt Cyan**, and **Sage Charcoal** from an expanding Liquid Glass toolbar with color-reflected tactile swatches.
-- **Sculpted Tactile Keypad** — Top-lit gradient bevel rims, curved inner highlights, subtle operator glow, Lucide geometric symbols (`÷`, `×`, `−`, `+`, `=`, `%`), and tuned haptic feedback.
-- **Auto-Equal Mode Toggle** — A compact, theme-matched mini switch mounted on the top-left of `=` (tap directly or long-press `=`):
-  - **OFF (default):** Type expressions in the main display and evaluate on `=`.
-  - **ON:** Expressions stream on the top line while the main result updates live as you type.
-- **Expression Engine & Quick Tools** — Operator precedence, parentheses with implicit multiplication, percentage, sign toggle (`±`), square root (`√x`), collapsible scientific strip (`x²`, `1/x`, `π`, `^`, `sin`, `cos`), unit converter presets (`°C ↔ °F`, `km → mi`, `kg → lb`, `cm → in`), and calculation history.
-- **Custom Typography & Branding** — Bundled **Yanone Kaffeesatz** & **Lucide** fonts, custom `1024×1024` tri-theme app icon (`assets/icon.png`), and matching launch splash screen (`assets/splash.png`).
+- **3 Liquid Glass Themes** — Instant switching between Sunset Amber, Cobalt Cyan, and Sage Charcoal.
+- **Tactile Keypad** — Sculpted bevel keys, Lucide geometric symbols, and tuned haptic feedback.
+- **Auto-Equal Mode** — Toggle live evaluation as you type or classic `=` evaluation right on the `=` key.
+- **Scientific & Quick Tools** — Full expression engine with parentheses, scientific strip, unit converter, and history.
+- **Custom Branding** — Bundled Yanone Kaffeesatz typography, tri-theme app icon, and launch splash screen.
 
 ---
 
